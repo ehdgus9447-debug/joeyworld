@@ -1,0 +1,2 @@
+- [Project context: KT 홈 화면 구조](project_kt_home_structure.md) — KT 홈 화면은 Home(/home)와 Home1004(/home1004) 두 버전이 공존. 8개 섹션 구조로 동일.
+- [Figma 파일 참조](reference_figma_files.md) — 프로젝트에서 사용하는 Figma 파일 키 및 노드 목록
